@@ -1,0 +1,16 @@
+[project]
+name = "test"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.4.1",
+    "pillow>=12.1.0",
+    "pydicom>=3.0.1",
+    "torch>=2.1",
+    "transformers>=4.45.0",
+    "accelerate>=0.33.0",
+    "sentencepiece>=0.1.99",
+    "streamlit>=1.53.0",
+]
