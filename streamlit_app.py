@@ -50,7 +50,7 @@ def load_model():
     """Load the MedGemma model and processor - cached to load only once"""
     try:
         # Login to Hugging Face
-        hf_token = os.getenv("HUGGING_FACE_TOKEN", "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")
+        hf_token = os.getenv("HUGGING_FACE_TOKEN", "")
         login(token=hf_token)
         
         model_id = "google/medgemma-1.5-4b-it"
